@@ -1,0 +1,26 @@
+Instance1
+
+sudo apt update
+sudo apt install nfs-common -y
+sudo mkdir /mnt/myEFS1
+sudo mount -t nfs4 -o nfsvers=4.1,rsize=1048576,wsize=1048576,hard,timeo=600,retrans=2,noresvport fs-0ed1dbd6c39daae51.efs.us-east-1.amazonaws.com:/ /mnt/myEFS1
+cd /mnt/myEFS1/
+sudo nano efs1.txt
+cat efs1.txt
+ls
+cat efs2.txt
+
+
+Instance2
+
+sudo apt update
+sudo apt install nfs-common -y
+sudo mkdir /mnt/myEFS2
+sudo mount -t nfs4 -o nfsvers=4.1,rsize=1048576,wsize=1048576,hard,timeo=600,retrans=2,noresvport fs-0ed1dbd6c39daae51.efs.us-east-1.amazonaws.com:/ /mnt/myEFS2
+cd /mnt/myEFS2/
+ls
+cat efs1.txt
+nano efs2.txt
+sudonano efs2.txt
+sudo nano efs2.txt
+ls

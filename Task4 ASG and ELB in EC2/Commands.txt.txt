@@ -1,0 +1,6 @@
+sudo apt update
+sudo apt install nginx -y
+sudo systemctl start nginx
+sudo systemctl enable nginx
+sudo apt install stress -y
+stress --cpu 4

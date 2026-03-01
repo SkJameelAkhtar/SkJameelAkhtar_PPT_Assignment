@@ -1,0 +1,10 @@
+sudo apt update
+sudo apt install nginx -y
+sudo systemctl start nginx
+sudo systemctl enable nginx
+sudo systemctl status nginx
+cd /var/www
+ls
+cd html
+ls
+sudo cp -r ~/portfolio/* .

@@ -1,0 +1,18 @@
+AZ1
+mkdir jameel
+cd jameel
+nano az1.txt
+cat az1.txt 
+
+AZ2
+lsblk -l
+sudo mount /dev/nvme1n1p1 /mnt/newvol
+ls
+cd /mnt/newvol/
+cd home
+ls
+cd ubuntu
+ls
+cd jameel
+ls
+cat az1.txt
