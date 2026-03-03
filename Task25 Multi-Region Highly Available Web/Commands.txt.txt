@@ -1,0 +1,9 @@
+sudo apt update
+sudo apt install nginx -y
+
+cd /var/www/html
+sudo nano index.nginx-debian.html
+
+sudo systemctl start nginx
+sudo systemctl enable nginx
+
